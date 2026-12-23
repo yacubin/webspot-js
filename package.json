@@ -21,7 +21,7 @@
   "scripts": {
     "build:debug": "webpack --config webpack.config.mjs --mode development",
     "build:release": "webpack --config webpack.config.mjs --mode production",
-    "prepare": "npm run build:release"
+    "postinstall": "npm run build:release"
   },
   "dependencies": {
     "jsdom": "^29.1.1",
